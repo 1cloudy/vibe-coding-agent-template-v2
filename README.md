@@ -1,5 +1,7 @@
 # Vibe Coding 标准 Agent 目录模板包 v2.0
 
+[![GitHub](https://img.shields.io/badge/GitHub-1cloudy%2Fvibe--coding--agent--template--v2-blue?logo=github)](https://github.com/1cloudy/vibe-coding-agent-template-v2)
+
 > 🎯 **一人公司的虚拟团队架构**
 > 
 > 基于 Hayes 的 `.claude/agents` 最佳实践，参考 Anthropic 官方文档整理。
